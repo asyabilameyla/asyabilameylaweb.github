@@ -1,0 +1,159 @@
+/* style.css
+   Tema: Dark Gold Luxury (elegant, subtle shimmer)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+  --bg-dark: #faf5f5;
+  --panel-dark: rgba(252, 247, 247, 0.68);
+  --gold: #fafaf8;     /* primary gold */
+  --gold-deep: #a88236;/* darker gold */
+  --cream: #f5f1f1;
+  --muted: #faf5f5;
+}
+
+/* Page background: textured gold image + dark overlay */
+html,body{
+  height:100%;
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  color: #030303;
+  background: url('img/bg-gold-luxury.jpg') center/cover fixed no-repeat;
+  background-color: var(--bg-dark);
+}
+
+/* Overlay so content readable */
+.site-overlay{
+  min-height:100%;
+  width:100%;
+  background: linear-gradient(180deg, rgba(243, 242, 242, 0.7), rgba(236, 236, 233, 0.72));
+  backdrop-filter: blur(1px);
+}
+
+/* NAVBAR */
+.navbar{
+  background: linear-gradient(90deg, rgba(201, 193, 90, 0.55), rgba(231, 216, 128, 0.35));
+  border-bottom: 1px solid (211, 181, 181, 0.03);
+}
+.navbar-brand{
+  font-family:'Playfair Display', serif;
+  color: var(--gold);
+  font-weight:700;
+  letter-spacing:1px;
+}
+.nav-link{ color: rgba(20, 16, 16, 0.85) !important; font-weight:500; }
+.nav-link:hover{ color: var(--gold) !important; }
+
+/* HERO */
+.hero {
+  min-height:72vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding: 6rem 1rem;
+}
+.hero .eyebrow { color: var(--muted); letter-spacing: 2px; font-size:0.9rem; }
+.hero h1 {
+  font-family:'Playfair Display', serif;
+  font-size:3.4rem;
+  margin:.4rem 0;
+  color: var(--cream);
+  text-shadow: 0 6px 20px rgba(5, 4, 4, 0.6);
+}
+.hero p { color: rgba(29, 27, 27, 0.85); font-size:1.05rem; max-width:760px; margin:0 auto; }
+
+
+/* HERO bottle decoration */
+.hero .bottle {
+  width:180px;
+  margin: 1.25rem auto 0;
+  filter: drop-shadow(0 12px 28px rgba(168,136,58,0.25));
+  animation: float 5s ease-in-out infinite;
+}
+@keyframes float { 0% {transform:translateY(0);} 50% {transform:translateY(-10px);} 100% {transform:translateY(0);} }
+
+/* SECTION TITLES */
+.section-title {
+  font-family:'Playfair Display', serif;
+  color: var(--gold);
+  font-size:1.9rem;
+  margin-bottom:1.25rem;
+  letter-spacing:.6px;
+}
+
+/* CARDS / PRODUCTS */
+.card-product {
+  background: linear-gradient(180deg, rgba(100, 77, 12, 0.548), rgba(255,255,255,0.02));
+  border: 1px solid rgba(200,168,74,0.12);
+  border-radius: 14px;
+  overflow:hidden;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.card-product:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 18px 45px rgba(11,11,11,0.6);
+}
+.card-product img { object-fit:cover; height:240px; width:100%; }
+
+/* PRODUCT DETAILS */
+.product-meta { color: var(--muted); font-size:0.95rem; }
+.price { color: var(--gold); font-weight:700; font-size:1.1rem; }
+
+/* BUTTONS */
+.btn-gold {
+  background: linear-gradient(180deg, var(--gold), var(--gold-deep));
+  color: #f3e8a6;
+  border-radius: 999px;
+  padding: .55rem 1.25rem;
+  font-weight:600;
+  border: none;
+  box-shadow: 0 6px 22px rgba(168,136,58,0.18);
+}
+.btn-outline-gold {
+  color: var(--gold);
+  border: 1px solid rgba(200,168,74,0.26);
+  background: transparent;
+  border-radius: 999px;
+}
+
+/* TESTIMONIALS */
+.testimonial {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border-left: 6px solid rgba(200,168,74,0.9);
+  padding:1.25rem;
+  border-radius: 10px;
+}
+.testimonial .name { color: var(--gold); font-weight:700; margin-top:.75rem; }
+
+/* DETAIL PAGE */
+.detail-hero {
+  padding: 3rem 1rem;
+  display:flex;
+  gap:2rem;
+  align-items:center;
+}
+.detail-hero .img { flex:1; max-width:420px; }
+.detail-hero .desc { flex:1.25; color: rgba(3, 3, 3, 0.92); }
+
+/* FOOTER */
+.site-footer {
+  padding:2.5rem 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.38), rgba(0,0,0,0.6));
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+.footer-brand { font-family:'Playfair Display', serif; color: var(--gold); font-size:1.25rem; }
+
+/* small screens */
+@media (max-width:768px){
+  .hero h1 { font-size:2.2rem; }
+  .detail-hero { flex-direction:column; padding:1.25rem; }
+  .hero { padding: 3.5rem 1rem; }
+}
+.hero {
+  position: relative;
+  padding:250px;
+  background: url("DESAIN\ TOKO\ PARFUM\ REFILL\ MEWAH\ DAN\ UNIK.jpg") center/cover no-repeat;
+  border-radius: 10px;
+}
