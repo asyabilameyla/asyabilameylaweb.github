@@ -7,10 +7,10 @@
 :root{
   --bg-dark: #faf5f5;
   --panel-dark: rgba(252, 247, 247, 0.68);
-  --gold: #fafaf8;     /* primary gold */
-  --gold-deep: #a88236;/* darker gold */
-  --cream: #f5f1f1;
-  --muted: #faf5f5;
+  --gold: #b8862f;     /* primary gold (richer for contrast) */
+  --gold-deep: #8f6a23;/* darker gold */
+  --cream: #fff8ef;
+  --muted: rgba(34,34,34,0.65); /* darker muted for readable body text */
 }
 
 /* Page background: textured gold image + dark overlay */
@@ -18,7 +18,7 @@ html,body{
   height:100%;
   margin:0;
   font-family: 'Poppins', sans-serif;
-  color: #030303;
+  color: #222222; /* darker main text for readability */
   background: url('img/bg-gold-luxury.jpg') center/cover fixed no-repeat;
   background-color: var(--bg-dark);
 }
@@ -54,7 +54,7 @@ html,body{
   text-align:center;
   padding: 6rem 1rem;
 }
-.hero .eyebrow { color: var(--muted); letter-spacing: 2px; font-size:0.9rem; }
+.hero .eyebrow { color: rgba(255,255,255,0.85); letter-spacing: 2px; font-size:0.9rem; }
 .hero h1 {
   font-family:'Playfair Display', serif;
   font-size:3.4rem;
@@ -98,8 +98,12 @@ html,body{
 .card-product img { object-fit:cover; height:240px; width:100%; }
 
 /* PRODUCT DETAILS */
-.product-meta { color: var(--muted); font-size:0.95rem; }
+.product-meta { color: rgba(80,80,80,0.8); font-size:0.95rem; }
 .price { color: var(--gold); font-weight:700; font-size:1.1rem; }
+
+/* Ensure card body text contrasts over image/background */
+.card-product .card-body{ background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.92)); color:#222; }
+.card-product .card-title{ color: #1f1b18; }
 
 /* BUTTONS */
 .btn-gold {
